@@ -1,6 +1,6 @@
 // tec-chat-widget.js - Refactored with Senior Frontend Best Practices
 document.addEventListener('DOMContentLoaded', () => {
-  const ASSISTANT_NAME = 'Asistente Technoloqie';
+  const ASSISTANT_NAME = 'Asistente Virtual Inteligente';
   const API_URL = 'http://127.0.0.1:8081/api/v1/messages';
   const ASSISTANT_ID = 'tec_cubepath_hackatonBot';
   const CREATED_BY = 'app-widget';
@@ -235,7 +235,7 @@ document.addEventListener('DOMContentLoaded', () => {
     if (isVisible && !existingFeedback) {
       const feedbackElement = `
         <li class="message-feedback">
-          <span>Technoloqie está pensando </span>
+          <span>asesor está pensando </span>
           <img src="https://cdn.jsdelivr.net/gh/dijavaji/tec-bubble-widget@develop/public/assets/img/load.svg" alt="Thinking...">
         </li>
       `;
